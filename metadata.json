@@ -1,0 +1,6 @@
+{
+  "name": "TripVibe",
+  "description": "Your Trip. Your Vibe. International travel agency, visa consultancy, air ticket & hotel booking, tour packages, and overseas work permit documentation support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

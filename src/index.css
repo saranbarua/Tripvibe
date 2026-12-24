@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --tv-navy: #101D46;
+  --tv-royal: #183B78;
+  --tv-orange: #FF8A24;
+  --tv-coral: #F04E37;
+  --tv-cream: #FFF8F0;
+  --tv-white: #FFFFFF;
+  --tv-sky: #EAF4FF;
+  --tv-muted: #667085;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+    color: var(--tv-navy);
+    background-color: var(--tv-white);
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Baloo Da 2', system-ui, sans-serif;
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: 'Plus Jakarta Sans', 'Baloo Da 2', system-ui, sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', 'Hind Siliguri', system-ui, sans-serif;
+}
+
+.font-bn-display {
+  font-family: 'Baloo Da 2', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-bn {
+  font-family: 'Hind Siliguri', 'Inter', system-ui, sans-serif;
+}
+
+@keyframes skyShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes cloudDriftSlow {
+  0% {
+    transform: translate3d(-4%, 0, 0);
+  }
+  50% {
+    transform: translate3d(4%, -4px, 0);
+  }
+  100% {
+    transform: translate3d(-4%, 0, 0);
+  }
+}
+
+@keyframes cloudDriftAlt {
+  0% {
+    transform: translate3d(3%, 0, 0);
+  }
+  50% {
+    transform: translate3d(-5%, 3px, 0);
+  }
+  100% {
+    transform: translate3d(3%, 0, 0);
+  }
+}
+
+.hero-animated-sky {
+  background: linear-gradient(125deg, #0D173A 0%, #101D46 32%, #183B78 65%, #244C8F 84%, #142758 100%);
+  background-size: 220% 220%;
+  animation: skyShift 22s ease-in-out infinite;
+}
+
+.cloud-drift-1 {
+  animation: cloudDriftSlow 26s ease-in-out infinite;
+}
+
+.cloud-drift-2 {
+  animation: cloudDriftAlt 34s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-animated-sky,
+  .cloud-drift-1,
+  .cloud-drift-2 {
+    animation: none;
+  }
+}
