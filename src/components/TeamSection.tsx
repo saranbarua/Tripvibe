@@ -1,9 +1,11 @@
-import { Mail, MessageCircle, UserRound } from 'lucide-react';
-import { TEAM_MEMBERS, buildWhatsAppUrl } from '../data/tripvibeData';
-import { Reveal } from './MotionPrimitives';
+import { Mail, MessageCircle } from "lucide-react";
+import { TEAM_MEMBERS, buildWhatsAppUrl } from "../data/tripvibeData";
+import { Reveal } from "./MotionPrimitives";
 
 export function TeamSection() {
-  const contactHref = buildWhatsAppUrl('Hello TripVibe! I would like to connect with your team.');
+  const contactHref = buildWhatsAppUrl(
+    "Hello TripVibe! I would like to connect with your team.",
+  );
 
   return (
     <section
@@ -24,8 +26,8 @@ export function TeamSection() {
             </p>
           </div>
           <p className="text-[13.5px] text-[#667085] max-w-sm">
-            Team names and verified portraits below are editable placeholders ready to be updated
-            with official staff profiles.
+            Team names and verified portraits below are editable placeholders
+            ready to be updated with official staff profiles.
           </p>
         </Reveal>
 
@@ -36,13 +38,14 @@ export function TeamSection() {
                 {/* Honest Studio Photo Placeholder Frame */}
                 <div className="relative aspect-[4/4.2] bg-gradient-to-br from-[#F4F8FD] to-[#E6EEF9] overflow-hidden flex flex-col items-center justify-center p-6 border-b border-[#101D46]/6">
                   <div
-                    className={`w-20 h-20 rounded-full bg-gradient-to-br ${member.accentGradient} text-white flex items-center justify-center shadow-lg transition-transform duration-500 group-hover:scale-105`}
+                    className={`w-40 h-40 rounded-full bg-gradient-to-br ${member.accentGradient} text-white flex items-center justify-center shadow-lg transition-transform duration-500 group-hover:scale-105`}
                   >
-                    <UserRound className="w-9 h-9" aria-hidden="true" />
+                    <img
+                      src={member.image}
+                      alt={member.displayName}
+                      className="w-40 h-40 rounded-full object-contain"
+                    />
                   </div>
-                  <span className="mt-4 text-[12px] font-medium text-[#667085]">
-                    Photo Placeholder
-                  </span>
 
                   {/* Hover Action Links */}
                   <div className="absolute inset-x-0 bottom-3 flex items-center justify-center gap-2 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-250">
